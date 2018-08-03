@@ -1,0 +1,1 @@
+### Página inicial e Detalhes do diagnóstico
