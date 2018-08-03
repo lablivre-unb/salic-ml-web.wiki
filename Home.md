@@ -1,3 +1,1 @@
-# Esboços
-* Página inicial (lista de projetos)
-* Detalhes do diagnóstico
+[Esboços das telas](https://github.com/lappis-unb/salic-ml-web/wiki/Esbo%C3%A7os-das-telas)
